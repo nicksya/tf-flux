@@ -1,4 +1,4 @@
-vars.tfvars
+*.tfvars
 .terraform.lock.hcl
 **/.terraform/*
 kind-cluster-config

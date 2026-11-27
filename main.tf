@@ -1,5 +1,5 @@
 module "kind_cluster" {
-  source = "github.com/den-vasyliev/tf-kind-cluster"
+  source      = "../tf-kind-cluster"
 }
 
 module "flux_bootstrap" {
